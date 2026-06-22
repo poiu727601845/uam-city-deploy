@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAM.CITY — 中国低空经济行业门户 | Urban Air Mobility</title>
+    <meta name="description" content="uam.city 是中国领先的 UAM（城市空中交通/低空经济）行业门户。提供低空经济政策、技术进展、产业分析、企业动态、投资趋势等深度内容。">
+    <meta name="keywords" content="UAM,城市空中交通,低空经济,eVTOL,电动垂直起降飞行器,低空经济政策,通航,无人机">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://uam.city/">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="中国低空经济行业门户 | 城市空中交通 — UAM.CITY">
+    <meta property="og:description" content="中国领先的城市空中交通和低空经济行业门户">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://uam.city/">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; line-height: 1.6; color: #333; background: #f5f7fa; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        header { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: white; padding: 40px 0 30px; text-align: center; }
+        header h1 { font-size: 2em; margin-bottom: 10px; }
+        header p { opacity: 0.9; font-size: 1.1em; }
+
+        nav { background: #1a1a2e; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; }
+        nav li { margin: 0; }
+        nav a { display: block; padding: 15px 20px; color: #ccc; text-decoration: none; font-size: 14px; transition: all 0.3s; }
+        nav a:hover, nav a.active { color: #fff; background: rgba(255,255,255,0.1); }
+
+        .page-hero { background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 50px 20px; text-align: center; border-radius: 0; margin-bottom: 30px; }
+        .page-hero h2 { font-size: 2em; margin-bottom: 15px; }
+        .page-hero p { font-size: 1.1em; max-width: 800px; margin: 0 auto; opacity: 0.95; }
+
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 30px 0; }
+        .stat-card { background: white; border-radius: 12px; padding: 30px 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.07); transition: transform 0.3s; }
+        .stat-card:hover { transform: translateY(-5px); }
+        .stat-card .number { font-size: 2em; font-weight: bold; color: #667eea; margin-bottom: 8px; }
+        .stat-card .label { color: #666; font-size: 0.95em; }
+
+        .section { margin: 40px 0; }
+        .section h2 { font-size: 1.5em; margin-bottom: 20px; color: #1a1a2e; border-left: 4px solid #667eea; padding-left: 15px; }
+
+        .articles { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin: 20px 0; }
+        .article-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.07); transition: transform 0.3s; }
+        .article-card:hover { transform: translateY(-5px); }
+        .article-card .img-container { height: 160px; display: flex; align-items: center; justify-content: center; font-size: 4em; }
+        .article-card:nth-child(1) .img-container { background: linear-gradient(135deg, #667eea, #764ba2); }
+        .article-card:nth-child(2) .img-container { background: linear-gradient(135deg, #f093fb, #f5576c); }
+        .article-card:nth-child(3) .img-container { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+        .article-card:nth-child(4) .img-container { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+        .article-card:nth-child(5) .img-container { background: linear-gradient(135deg, #fa709a, #fee140); }
+        .article-card h3 { padding: 20px 20px 10px; font-size: 1.2em; }
+        .article-card p { padding: 0 20px 15px; color: #666; font-size: 0.95em; }
+        .article-card .meta { padding: 0 20px 20px; }
+        .article-card .meta a { color: #667eea; text-decoration: none; font-weight: 500; }
+        .article-card .meta a:hover { text-decoration: underline; }
+        .article-card .meta span { color: #999; font-size: 0.85em; margin-right: 10px; }
+
+        .cta { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: white; padding: 40px 20px; text-align: center; border-radius: 12px; margin: 40px 0; }
+        .cta h2 { margin-bottom: 15px; font-size: 1.5em; }
+        .cta p { margin: 5px 0; }
+
+        .video-container { margin: 30px 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .video-container iframe { width: 100%; height: 400px; border: none; }
+
+        footer { background: #1a1a2e; color: #999; text-align: center; padding: 30px 0; margin-top: 40px; }
+        footer p { margin-bottom: 10px; }
+        .footer-links a { color: #666; text-decoration: none; margin: 0 10px; font-size: 13px; }
+        .footer-links a:hover { color: #fff; }
+
+        .back-to-top { position: fixed; bottom: 30px; right: 30px; background: #667eea; color: white; border: none; padding: 12px 16px; border-radius: 50%; cursor: pointer; font-size: 20px; opacity: 0; transition: opacity 0.3s; box-shadow: 0 4px 12px rgba(102,126,234,0.4); }
+        .back-to-top.show { opacity: 1; }
+        .back-to-top:hover { background: #764ba2; }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.5em; }
+            .page-hero h2 { font-size: 1.5em; }
+            .stats { grid-template-columns: repeat(2, 1fr); }
+            .articles { grid-template-columns: 1fr; }
+            nav a { padding: 10px 12px; font-size: 13px; }
+            .video-container iframe { height: 250px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>UAM.CITY — 中国低空经济行业门户</h1>
+            <p>城市空中交通 · 低空经济 · 行业门户</p>
+        </div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">首页</a></li>
+            <li><a href="policy.html">政策法规</a></li>
+            <li><a href="technology.html">技术进展</a></li>
+            <li><a href="enterprise.html">企业动态</a></li>
+            <li><a href="investment.html">投资趋势</a></li>
+            <li><a href="report.html">行业报告</a></li>
+            <li><a href="qa/">问答</a></li>
+            <li><a href="tools.html">工具导航</a></li>
+            <li><a href="search.html">搜索</a></li>
+        </ul>
+    </nav>
+    
+    <main class="container">
+        <section class="page-hero">
+            <h2>🚀 万亿级赛道，即将起飞</h2>
+            <p><strong>UAM（Urban Air Mobility）</strong> = 城市空中交通，是利用电动垂直起降飞行器（eVTOL）实现城市及周边地区高效、便捷、环保的人员和货物运输。2025年低空经济市场规模已达<strong>1.5万亿元</strong>，预计2026年突破万亿门槛。这是国家战略级新兴产业。</p>
+        </section>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="number">1.5万亿</div>
+                <div class="label">2025年市场规模</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">1084</div>
+                <div class="label">2026年新增专利数</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">95亿</div>
+                <div class="label">eVTOL细分市场</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">700+</div>
+                <div class="label">头部企业订单量</div>
+            </div>
+        </div>
+        
+        <section class="section">
+            <h2>📂 内容分类</h2>
+            <div class="articles">
+                <article class="article-card">
+                    <div class="img-container">📜</div>
+                    <h3>政策法规</h3>
+                    <p>2026年低空经济纳入国家新兴支柱产业，各省市密集立法，空域管理改革持续推进。</p>
+                    <div class="meta"><a href="policy.html">阅读全文 →</a></div>
+                </article>
+                <article class="article-card">
+                    <div class="img-container">🚁</div>
+                    <h3>技术进展</h3>
+                    <p>亿航智能、小鹏汇天、峰飞航空等头部企业持续推进适航认证和商业化运营。</p>
+                    <div class="meta"><a href="technology.html">阅读全文 →</a></div>
+                </article>
+                <article class="article-card">
+                    <div class="img-container">💼</div>
+                    <h3>企业动态</h3>
+                    <p>头部企业订单超700架，小鹏飞行汽车工厂开启试产，2027年规模化运营。</p>
+                    <div class="meta"><a href="enterprise.html">阅读全文 →</a></div>
+                </article>
+                <article class="article-card">
+                    <div class="img-container">💰</div>
+                    <h3>投资趋势</h3>
+                    <p>未来五年低空经济有望带来近万亿潜在融资需求，涵盖装备制造、基础设施、运营服务三大领域。</p>
+                    <div class="meta"><a href="investment.html">阅读全文 →</a></div>
+                </article>
+                <article class="article-card">
+                    <div class="img-container">📊</div>
+                    <h3>行业报告</h3>
+                    <p>深度研报、数据解读、未来展望，涵盖市场规模、产业链、竞争格局。</p>
+                    <div class="meta"><a href="report.html">阅读全文 →</a></div>
+                </article>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>📰 最新动态（2026年6月）</h2>
+            <div class="articles">
+                <article class="article-card">
+                    <div class="img-container">📊</div>
+                    <h3>2026年低空物流发展现状与趋势分析</h3>
+                    <p>2026年中国无人机物流配送市场规模预计将达到580亿元人民币，年均复合增长率维持在35%以上的高位。本文深度分析行业发展现状与未来趋势。</p>
+                    <div class="meta"><span>2026-06-22</span><span>行业动态</span> <a href="articles/20260622_1782089991.html">阅读全文 →</a></div>
+                </article>
+                <article class="article-card">
+                    <div class="img-container">🔬</div>
+                    <h3>低空经济新增专利超千项，创新活力领跑全球</h3>
+                    <p>据中国经济信息社"行业洞察"数据，2026年至今中国已成功申请1084项低空经济相关专利，另有6223项新增专利正在审批中。</p>
+                    <div class="meta"><span>2026-05-21</span><span>技术进展</span> <a href="technology.html">阅读全文 →</a></div>
+                </article>
+                <article class="article-card">
+                    <div class="img-container">🏭</div>
+                    <h3>低空经济"四极"格局成型：从政策驱动到商业驱动</h3>
+                    <p>2026年3月，低空经济产业格局逐步形成四大增长极：低空装备制造、低空基础设施、低空运营服务、低空数字平台。</p>
+                    <div class="meta"><span>2026-03-09</span><span>产业分析</span> <a href="report.html">阅读全文 →</a></div>
+                </article>
+                <article class="article-card">
+                    <div class="img-container">💹</div>
+                    <h3>中国银行研究院：未来五年近万亿潜在融资需求</h3>
+                    <p>中国银行研究院预测，低空装备制造可衍生超2000亿元融资需求，低空基础设施和运营领域也将带来近万亿的融资空间。</p>
+                    <div class="meta"><span>2026-05-27</span><span>投资趋势</span> <a href="investment.html">阅读全文 →</a></div>
+                </article>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>🎬 视频推荐</h2>
+            <div class="video-container">
+                <iframe src="https://player.bilibili.com/player.html?bvid=BV18Xp2eYEiA&p=1&autoplay=0" title="多地低空经济上新 eVTOL - 央视新闻" allowfullscreen></iframe>
+            </div>
+        </section>
+        
+        <section class="cta">
+            <h2>📩 关注 UAM.CITY，第一时间获取行业深度分析</h2>
+            <p>联系我们：727601845@qq.com</p>
+            <p style="margin-top:10px;font-size:12px;color:rgba(255,255,255,0.7)">数据更新于：2026-06-22 06:25</p>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 uam.city — 城市空中交通门户 · 保留所有权利</p>
+            <div class="footer-links">
+                <a href="/robots.txt">Robots.txt</a>
+                <a href="/sitemap.xml">Sitemap</a>
+                <a href="mailto:727601845@qq.com">联系我们</a>
+                <a href="https://wanwang.aliyun.com/domain/uam.city" target="_blank" rel="noopener" style="color:#999;font-size:11px;">域名出售</a>
+            </div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop" title="回到顶部">↑</button>
+
+    <script>
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            backToTop.classList.toggle('show', window.scrollY > 400);
+        });
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# UAM.CITY — 低空经济行业门户
+
+中国领先的 UAM（城市空中交通/低空经济）行业门户。
+
+## 联系方式
+- Email: 727601845@qq.com
+- 网站: https://uam.city
+
+## 网站结构
+- 首页: index.html
+- 政策法规: policy.html
+- 技术进展: technology.html
+- 企业动态: enterprise.html
+- 投资趋势: investment.html
+- 行业报告: report.html
+- 工具导航: tools.html
+- 搜索: search.html
+- SEO 看板: seo-dashboard.html
+- 问答: qa/
+
+## 技术栈
+- 纯 HTML + CSS（无外部依赖）
+- 响应式设计
+- 内联样式

@@ -1,0 +1,14 @@
+# UAM.CITY - Robots.txt
+
+User-agent: *
+Allow: /
+Allow: /policy.html
+Allow: /technology.html
+Allow: /enterprise.html
+Allow: /investment.html
+Allow: /report.html
+Allow: /tools.html
+Allow: /search.html
+Allow: /qa/
+
+Sitemap: https://uam.city/sitemap.xml
