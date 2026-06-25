@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-06-25T12:52:01.262663",
+  "timestamp": "2026-06-25T13:33:17.770599",
   "pages": [
     {
       "url": "https://uam.city/",
@@ -17,25 +17,22 @@
           "recommendation": "添加FAQPage结构化数据"
         },
         "eeat_signals": {
-          "score": 12,
+          "score": 7,
           "max": 20,
           "signals": [
-            "date",
             "contact",
             "external_links"
           ]
         },
         "ai_readability": {
           "score": 13,
-          "word_count": 832,
+          "word_count": 840,
           "structured_elements": 1
         },
         "schema_markup": {
-          "score": 13,
-          "count": 1,
-          "types": [
-            "WebSite"
-          ]
+          "score": 0,
+          "count": 0,
+          "recommendation": "添加Schema Markup"
         },
         "internal_linking": {
           "score": 10,
@@ -43,12 +40,66 @@
           "breadcrumb": false
         },
         "image_alt": {
-          "score": 10,
-          "count": 0
+          "score": 15,
+          "total": 1,
+          "with_alt": 1,
+          "without_alt": 0
         },
         "crawlability": {
           "score": 10,
-          "response_time": 1.955393
+          "response_time": 0.882963
+        }
+      }
+    },
+    {
+      "url": "https://uam.city/policy",
+      "path": "/policy",
+      "status": 200,
+      "checks": {
+        "heading_structure": {
+          "score": 10,
+          "count": 17,
+          "h1_count": 1
+        },
+        "faq_structured_data": {
+          "score": 0,
+          "needs_schema": true,
+          "recommendation": "添加FAQPage结构化数据"
+        },
+        "eeat_signals": {
+          "score": 7,
+          "max": 20,
+          "signals": [
+            "contact",
+            "external_links"
+          ]
+        },
+        "ai_readability": {
+          "score": 13,
+          "word_count": 634,
+          "structured_elements": 1
+        },
+        "schema_markup": {
+          "score": 10,
+          "count": 1,
+          "types": [
+            "CollectionPage"
+          ]
+        },
+        "internal_linking": {
+          "score": 10,
+          "internal_links": 4,
+          "breadcrumb": false
+        },
+        "image_alt": {
+          "score": 15,
+          "total": 1,
+          "with_alt": 1,
+          "without_alt": 0
+        },
+        "crawlability": {
+          "score": 10,
+          "response_time": 0.640425
         }
       }
     },
@@ -59,7 +110,7 @@
       "checks": {
         "heading_structure": {
           "score": 10,
-          "count": 43,
+          "count": 7,
           "h1_count": 1
         },
         "faq_structured_data": {
@@ -68,24 +119,23 @@
           "recommendation": "添加FAQPage结构化数据"
         },
         "eeat_signals": {
-          "score": 12,
+          "score": 7,
           "max": 20,
           "signals": [
-            "date",
             "contact",
             "external_links"
           ]
         },
         "ai_readability": {
-          "score": 18,
-          "word_count": 2976,
-          "structured_elements": 12
+          "score": 13,
+          "word_count": 337,
+          "structured_elements": 1
         },
         "schema_markup": {
-          "score": 14,
+          "score": 10,
           "count": 1,
           "types": [
-            "Article"
+            "CollectionPage"
           ]
         },
         "internal_linking": {
@@ -94,12 +144,14 @@
           "breadcrumb": false
         },
         "image_alt": {
-          "score": 10,
-          "count": 0
+          "score": 15,
+          "total": 1,
+          "with_alt": 1,
+          "without_alt": 0
         },
         "crawlability": {
           "score": 10,
-          "response_time": 1.432953
+          "response_time": 1.239274
         }
       }
     },
@@ -110,7 +162,7 @@
       "checks": {
         "heading_structure": {
           "score": 10,
-          "count": 50,
+          "count": 5,
           "h1_count": 1
         },
         "faq_structured_data": {
@@ -119,24 +171,23 @@
           "recommendation": "添加FAQPage结构化数据"
         },
         "eeat_signals": {
-          "score": 12,
+          "score": 7,
           "max": 20,
           "signals": [
-            "date",
             "contact",
             "external_links"
           ]
         },
         "ai_readability": {
-          "score": 18,
-          "word_count": 4086,
-          "structured_elements": 32
+          "score": 13,
+          "word_count": 361,
+          "structured_elements": 2
         },
         "schema_markup": {
-          "score": 14,
+          "score": 10,
           "count": 1,
           "types": [
-            "Article"
+            "CollectionPage"
           ]
         },
         "internal_linking": {
@@ -145,12 +196,14 @@
           "breadcrumb": false
         },
         "image_alt": {
-          "score": 10,
-          "count": 0
+          "score": 15,
+          "total": 1,
+          "with_alt": 1,
+          "without_alt": 0
         },
         "crawlability": {
           "score": 10,
-          "response_time": 1.774621
+          "response_time": 0.956273
         }
       }
     },
@@ -161,7 +214,7 @@
       "checks": {
         "heading_structure": {
           "score": 10,
-          "count": 8,
+          "count": 7,
           "h1_count": 1
         },
         "faq_structured_data": {
@@ -170,24 +223,23 @@
           "recommendation": "添加FAQPage结构化数据"
         },
         "eeat_signals": {
-          "score": 12,
+          "score": 7,
           "max": 20,
           "signals": [
-            "date",
             "contact",
             "external_links"
           ]
         },
         "ai_readability": {
-          "score": 13,
-          "word_count": 349,
+          "score": 8,
+          "word_count": 298,
           "structured_elements": 1
         },
         "schema_markup": {
-          "score": 14,
+          "score": 10,
           "count": 1,
           "types": [
-            "Article"
+            "CollectionPage"
           ]
         },
         "internal_linking": {
@@ -196,12 +248,14 @@
           "breadcrumb": false
         },
         "image_alt": {
-          "score": 10,
-          "count": 0
+          "score": 15,
+          "total": 1,
+          "with_alt": 1,
+          "without_alt": 0
         },
         "crawlability": {
           "score": 10,
-          "response_time": 1.415037
+          "response_time": 0.930894
         }
       }
     },
@@ -212,12 +266,12 @@
       "checks": {
         "heading_structure": {
           "score": 10,
-          "count": 28,
+          "count": 23,
           "h1_count": 1
         },
         "faq_structured_data": {
           "score": 8,
-          "count": 20,
+          "count": 16,
           "needs_schema": true
         },
         "eeat_signals": {
@@ -230,7 +284,7 @@
         },
         "ai_readability": {
           "score": 15,
-          "word_count": 2322,
+          "word_count": 1823,
           "structured_elements": 0
         },
         "schema_markup": {
@@ -244,12 +298,14 @@
           "breadcrumb": false
         },
         "image_alt": {
-          "score": 10,
-          "count": 0
+          "score": 15,
+          "total": 1,
+          "with_alt": 1,
+          "without_alt": 0
         },
         "crawlability": {
           "score": 10,
-          "response_time": 2.291024
+          "response_time": 0.634287
         }
       }
     },
@@ -277,7 +333,7 @@
         },
         "ai_readability": {
           "score": 8,
-          "word_count": 141,
+          "word_count": 142,
           "structured_elements": 1
         },
         "schema_markup": {
@@ -293,12 +349,14 @@
           "breadcrumb": false
         },
         "image_alt": {
-          "score": 10,
-          "count": 0
+          "score": 15,
+          "total": 1,
+          "with_alt": 1,
+          "without_alt": 0
         },
         "crawlability": {
           "score": 10,
-          "response_time": 1.628947
+          "response_time": 0.790294
         }
       }
     },
@@ -326,7 +384,7 @@
         },
         "ai_readability": {
           "score": 8,
-          "word_count": 150,
+          "word_count": 165,
           "structured_elements": 1
         },
         "schema_markup": {
@@ -342,15 +400,17 @@
           "breadcrumb": false
         },
         "image_alt": {
-          "score": 10,
-          "count": 0
+          "score": 15,
+          "total": 1,
+          "with_alt": 1,
+          "without_alt": 0
         },
         "crawlability": {
-          "score": 7,
-          "response_time": 3.706399
+          "score": 10,
+          "response_time": 0.874217
         }
       }
     }
   ],
-  "total_score": 57
+  "total_score": 55
 }

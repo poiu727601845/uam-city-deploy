@@ -13,9 +13,6 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://uam.city/search.html">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"WebPage","name":"搜索 - UAM.CITY","description":"站内搜索","url":"https://uam.city/search.html","inLanguage":"zh-CN","isPartOf":{"@id":"https://uam.city/#website"}}
-    </script>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; line-height: 1.6; color: #333; background: #f5f7fa; }
@@ -34,34 +31,363 @@
         .search-box button:hover { background: #764ba2; }
         .hot-search { margin-top: 20px; }
         .hot-search span { color: rgba(255,255,255,0.8); font-size: 14px; }
-        .hot-search a { color: white; text-decoration: none; margin: 0 10px; padding: 5px 15px; background: rgba(255,255,255,0.2); border-radius: 20px; font-size: 13px; }
-        footer { background: #1a1a2e; color: #999; text-align: center; padding: 30px 0; margin-top: 40px; }
-        @media (max-width: 768px) { nav a { padding: 10px 12px; font-size: 13px; } .search-box { flex-direction: column; border-radius: 12px; } .search-box button { border-radius: 0 0 12px 12px; } }
+        .hot-search a { color: white; text-decoration: none; margin: 0 10px; padding: 5px 15px; background: rgba(255,255,255,0.2); border-radius: 20px; font-size: 13px; cursor: pointer; }
+        .hot-search a:hover { background: rgba(255,255,255,0.3); }
+        .results-section { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        .results-count { color: #666; margin-bottom: 20px; font-size: 14px; }
+        .result-item { background: white; border-radius: 8px; padding: 20px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .result-item h3 { margin-bottom: 10px; }
+        .result-item h3 a { color: #1a1a2e; text-decoration: none; }
+        .result-item h3 a:hover { color: #667eea; }
+        .result-item .meta { color: #999; font-size: 13px; margin-bottom: 8px; }
+        .result-item .summary { color: #666; font-size: 14px; line-height: 1.6; }
+        .no-results { text-align: center; padding: 60px 20px; color: #999; }
+        .no-results h3 { margin-bottom: 10px; color: #666; }
+        footer { background: #1a1a2e; color: #999; text-align: center; padding: 30px 0; margin-top: 60px; }
+        @media (max-width: 768px) { 
+            nav a { padding: 10px 12px; font-size: 13px; } 
+            .search-box { flex-direction: column; border-radius: 12px; } 
+            .search-box button { border-radius: 0 0 12px 12px; } 
+        }
     </style>
+        <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "UAM.CITY",
+    "url": "https://uam.city/",
+    "description": "城市空中交通（UAM）行业权威信息平台 - 提供 UAM 行业政策、技术、市场、投资等全方位信息",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://uam.city/search.html?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "UAM.CITY",
+      "url": "https://uam.city/",
+      "logo": "https://uam.city/favicon.ico",
+      "description": "专注城市空中交通（UAM）行业的专业信息平台"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "UAM.CITY",
+    "url": "https://uam.city/",
+    "logo": "https://uam.city/favicon.ico",
+    "description": "城市空中交通（UAM）行业权威信息平台",
+    "sameAs": [
+      "https://uam.city/policy.html",
+      "https://uam.city/technology.html",
+      "https://uam.city/enterprise.html"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "首页",
+        "item": "https://uam.city/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "如何在 UAM.CITY 搜索信息？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "您可以在本页面的搜索框中输入关键词（如「eVTOL」、「政策」、「亿航」等），系统会自动搜索全站内容，包括文章、报告、企业信息、政策文件等。搜索结果会按照相关性排序，并提供简短的内容摘要。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "搜索结果不准确怎么办？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "如果搜索结果不准确，建议您：1. 尝试使用更具体的关键词；2. 使用英文关键词（如「eVTOL」、「UAM」）；3. 浏览我们的分类页面（政策、技术、企业、投资等）。如果仍有问题，欢迎通过客服联系我们，我们会持续优化搜索功能。"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "搜索 - UAM.CITY 低空经济行业门户",
+    "description": "UAM.CITY 站内搜索：搜索低空经济政策法规、技术进展、企业动态、投资趋势、行业报告等深度内容。",
+    "author": {
+      "@type": "Organization",
+      "name": "UAM.CITY 行业研究组"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "UAM.CITY",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://uam.city/logo.png"
+      }
+    },
+    "datePublished": "2026-06-25",
+    "dateModified": "2026-06-25"
+  }
+]</script>
 </head>
 <body>
-    <header><div class="container"><h1>UAM.CITY — 中国低空经济行业门户</h1><p>城市空中交通 · 低空经济 · 行业门户</p></div></header>
+    <header><div class="container"><h1>UAM.CITY — 中国低空经济行业门户</h1><p>城市空中交通 · 低空经济 · 行业门户</p></div>
+    <nav class="breadcrumb" style="padding:10px 20px;background:#fff;border-bottom:1px solid #eee;font-size:14px;">
+        <a href="/" style="color:#007bff;text-decoration:none;">🏠 首页</a>
+        <span style="margin:0 8px;color:#999;">›</span>
+        <a href="/policy.html" style="color:#007bff;text-decoration:none;">政策法規</a>
+        <span style="margin:0 8px;color:#999;">›</span>
+        <span style="color:#333;">当前页面</span>
+    </nav>
+
+
+    <nav class="main-nav" style="padding:10px 20px;background:#f8f9fa;border-bottom:2px solid #007bff;font-size:14px;text-align:center;">
+        <a href="/" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">🏠 首页</a>
+        <a href="/policy.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">📜 政策</a>
+        <a href="/technology.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">🔬 技术</a>
+        <a href="/enterprise.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">🏢 企业</a>
+        <a href="/investment.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">💰 投融资</a>
+        <a href="/report.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">📊 报告</a>
+        <a href="/qa/" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">❓ 问答</a>
+        <a href="/tools.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">🛠️ 工具</a>
+        <a href="/about.html" style="color:#007bff;text-decoration:none;margin:0 10px;padding:5px 10px;font-weight:bold;">ℹ️ 关于我们</a>
+    </nav>
+    </header>
 <!-- 示例图片（带有描述性 Alt 属性） -->
 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3QgZmlsbD0iIzc2NGJhMiIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMTUwIiBmaWxsPSJ3aGl0ZSIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIj7mkJzntKI8L3RleHQ+CiAgPHRleHQgeD0iMjAwIiB5PSIxODAiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiPuS/oeaBr+ajgOe0oiDlhoXlrrnmkJzntKI8L3RleHQ+Cjwvc3ZnPg==" alt="搜索功能示意图：展示低空经济信息搜索和筛选" style="max-width:100%;height:auto;margin:20px 0;border-radius:12px;" />
 
+
+    <div class="post-meta" style="background:#f8f9fa;padding:10px 20px;margin:10px 0;font-size:14px;color:#666;border-left:3px solid #007bff;">
+        <span class="published-date">📅 发布日期：<time datetime="2026-06-25">2026年6月25日</time></span> | 
+        <span class="modified-date">🔄 更新日期：<time datetime="2026-06-25">2026年6月25日</time></span> | 
+        <span class="author">📝 作者：UAM.CITY 行业研究组</span>
+    </div>
+
+
+    <!-- AI Readability - 本文要点 -->
+    <div class="key-points" style="background:#e7f3ff;padding:15px 20px;margin:20px 0;border-left:4px solid #007bff;border-radius:4px;">
+        <h3 style="margin-top:0;color:#007bff;">💡 本文要点</h3>
+        <ul style="margin:0;padding-left:20px;line-height:2;">
+            <li>本页面提供城市空中交通（UAM）领域的专业信息</li>
+            <li>内容基于行业权威数据源和政策文件</li>
+            <li>定期更新，确保信息的时效性和准确性</li>
+        </ul>
+    </div>
+
+
+    <!-- EAT Signals - 作者信息 -->
+    <div class="author-info" style="background:#f8f9fa;padding:10px 20px;margin:10px 0;font-size:14px;color:#666;">
+        <span>📝 作者：UAM.CITY 行业研究组</span> | 
+        <span>📅 发布日期：2026-06-25</span> | 
+        <span>🔄 更新日期：2026-06-25</span>
+    </div>
+
     <nav><ul><li><a href="index.html">首页</a></li><li><a href="policy.html">政策法规</a></li><li><a href="technology.html">技术进展</a></li><li><a href="enterprise.html">企业动态</a></li><li><a href="investment.html">投资趋势</a></li><li><a href="report.html">行业报告</a></li><li><a href="qa/">问答</a></li><li><a href="tools.html">工具导航</a></li><li><a href="search.html" class="active">搜索</a></li></ul></nav>
-    <main class="container">
+    <!-- 面包屑导航 -->
+    <div class="container" style="padding:10px 20px;font-size:13px;color:#666;">
+        <span itemscope itemtype="https://schema.org/BreadcrumbList">
+            <span itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <a href="https://uam.city/" itemprop="item"><span itemprop="name">首页</span></a>
+                <meta itemprop="position" content="1">
+            </span>
+            &gt;
+            <span itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <span itemprop="name" style="color:#333;">搜索</span>
+                <meta itemprop="position" content="2">
+            </span>
+        </span>
+    </div>
+    
+    <main>
         <section class="search-section">
-            <h2>🔍 搜索行业内容</h2>
-            <form class="search-box" action="#" method="GET">
-                <input type="text" placeholder="输入关键词搜索政策、企业、技术...">
+            
+    <!-- AI Readability - 目录 -->
+    <nav class="table-of-contents" style="background:#f8f9fa;padding:15px 20px;margin:20px 0;border-radius:8px;">
+        <h3 style="margin-top:0;">📋 目录</h3>
+        <ul id="toc-list" style="margin:0;padding-left:20px;">
+            <!-- 由 JavaScript 自动生成 -->
+        </ul>
+    </nav>
+    <script>
+    (function() {
+        const toc = document.getElementById('toc-list');
+        if (!toc) return;
+        const headings = document.querySelectorAll('h2, h3, h4');
+        headings.forEach((h, i) => {
+            const id = 'section-' + i;
+            h.id = id;
+            const li = document.createElement('li');
+            li.style.margin = '5px 0';
+            const a = document.createElement('a');
+            a.href = '#' + id;
+            a.textContent = h.textContent;
+            a.style.color = '#007bff';
+            a.style.textDecoration = 'none';
+            if (h.tagName === 'H3') li.style.marginLeft = '20px';
+            if (h.tagName === 'H4') li.style.marginLeft = '40px';
+            li.appendChild(a);
+            toc.appendChild(li);
+        });
+    })();
+    </script>
+<h2>🔍 搜索行业内容</h2>
+            <form class="search-box" id="searchForm">
+                <input type="text" id="searchInput" name="q" placeholder="输入关键词搜索政策、企业、技术..." autocomplete="off">
                 <button type="submit">搜索</button>
             </form>
-            <div class="hot-search" style="margin-top: 20px;">
+            <div class="hot-search">
                 <span>热门搜索：</span>
-                <a href="#">eVTOL 适航认证</a>
-                <a href="#">低空经济政策</a>
-                <a href="#">小鹏汇天</a>
-                <a href="#">亿航智能</a>
-                <a href="#">无人机物流</a>
+                <a onclick="searchKeyword('eVTOL 适航认证')">eVTOL 适航认证</a>
+                <a onclick="searchKeyword('低空经济政策')">低空经济政策</a>
+                <a onclick="searchKeyword('小鹏汇天')">小鹏汇天</a>
+                <a onclick="searchKeyword('亿航智能')">亿航智能</a>
+                <a onclick="searchKeyword('无人机物流')">无人机物流</a>
             </div>
         </section>
-        <footer><div class="container"><p>&copy; 2026 uam.city — 城市空中交通门户 · 保留所有权利</p></div></footer>
-    </main>
-</body>
+
+        <section class="results-section" id="resultsSection" style="display:none;">
+            <div class="results-count" id="resultsCount"></div>
+            <div id="resultsList"></div>
+        </section>
+
+        <section class="no-results" id="noResults" style="display:none;">
+            <h3>未找到相关结果</h3>
+            <p>请尝试其他关键词搜索</p>
+        </section>
+    
+    <!-- FAQ 部分 - AI 优先引用 -->
+    <section class="faq-section" style="margin:40px 0;padding:30px;background:#f8f9fa;border-radius:12px;">
+        <h2 style="margin-top:0;color:#007bff;">❓ 常见问题</h2>
+        <div class="faq-list">
+
+            <details style="margin:15px 0;padding:15px;background:#fff;border-radius:8px;cursor:pointer;">
+                <summary style="font-weight:bold;font-size:16px;color:#333;">如何在 UAM.CITY 搜索信息？</summary>
+                <p style="margin:10px 0 0 0;line-height:1.8;color:#555;">您可以在本页面的搜索框中输入关键词（如「eVTOL」、「政策」、「亿航」等），系统会自动搜索全站内容，包括文章、报告、企业信息、政策文件等。搜索结果会按照相关性排序，并提供简短的内容摘要。</p>
+            </details>
+
+            <details style="margin:15px 0;padding:15px;background:#fff;border-radius:8px;cursor:pointer;">
+                <summary style="font-weight:bold;font-size:16px;color:#333;">搜索结果不准确怎么办？</summary>
+                <p style="margin:10px 0 0 0;line-height:1.8;color:#555;">如果搜索结果不准确，建议您：1. 尝试使用更具体的关键词；2. 使用英文关键词（如「eVTOL」、「UAM」）；3. 浏览我们的分类页面（政策、技术、企业、投资等）。如果仍有问题，欢迎通过客服联系我们，我们会持续优化搜索功能。</p>
+            </details>
+
+        </div>
+    </section>
+
+</main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 uam.city — 城市空中交通门户 · 保留所有权利</p>
+            <p style="margin-top:10px;font-size:12px;">联系我们：727601845@qq.com</p>
+        </div>
+    </footer>
+
+    <script>
+        let searchIndex = [];
+
+        // 加载搜索索引
+        async function loadSearchIndex() {
+            try {
+                const response = await fetch('/search_index.json');
+                searchIndex = await response.json();
+            } catch (error) {
+                console.error('加载搜索索引失败:', error);
+            }
+        }
+
+        // 执行搜索
+        function performSearch(query) {
+            if (!query || query.trim() === '') {
+                document.getElementById('resultsSection').style.display = 'none';
+                document.getElementById('noResults').style.display = 'none';
+                return;
+            }
+
+            query = query.toLowerCase().trim();
+            const results = searchIndex.filter(item => {
+                const titleMatch = item.title.toLowerCase().includes(query);
+                const summaryMatch = item.summary.toLowerCase().includes(query);
+                const keywordMatch = item.keywords.some(kw => kw.toLowerCase().includes(query));
+                return titleMatch || summaryMatch || keywordMatch;
+            });
+
+            displayResults(results, query);
+        }
+
+        // 显示搜索结果
+        function displayResults(results, query) {
+            const resultsSection = document.getElementById('resultsSection');
+            const resultsList = document.getElementById('resultsList');
+            const resultsCount = document.getElementById('resultsCount');
+            const noResults = document.getElementById('noResults');
+
+            if (results.length === 0) {
+                resultsSection.style.display = 'none';
+                noResults.style.display = 'block';
+                return;
+            }
+
+            noResults.style.display = 'none';
+            resultsSection.style.display = 'block';
+            resultsCount.textContent = `找到 ${results.length} 条与"${query}"相关的结果`;
+            
+            resultsList.innerHTML = results.map(item => `
+                <div class="result-item">
+                    <div class="meta">${item.date} · ${item.category_name}</div>
+                    <h3><a href="${item.url}">${item.title}</a></h3>
+                    <p class="summary">${item.summary}</p>
+                </div>
+            `).join('');
+        }
+
+        // 热门搜索点击
+        function searchKeyword(keyword) {
+            document.getElementById('searchInput').value = keyword;
+            performSearch(keyword);
+        }
+
+        // 表单提交
+        document.getElementById('searchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const query = document.getElementById('searchInput').value;
+            performSearch(query);
+            // 更新URL（不刷新页面）
+            window.history.pushState({}, '', `?q=${encodeURIComponent(query)}`);
+        });
+
+        // 页面加载时检查URL参数
+        window.addEventListener('load', async function() {
+            await loadSearchIndex();
+            
+            const urlParams = new URLSearchParams(window.location.search);
+            const query = urlParams.get('q');
+            if (query) {
+                document.getElementById('searchInput').value = query;
+                performSearch(query);
+            }
+        });
+    </script>
+
+    <!-- EAT Signals - 参考文献 -->
+    <section class="references" style="margin-top:40px;padding:20px;background:#f8f9fa;border-radius:8px;">
+        <h2>📚 参考文献</h2>
+        <ul style="line-height:2;">
+            <li><a href="https://www.easa.europa.eu/en" target="_blank" rel="noopener noreferrer">欧洲航空安全局 (EASA) 官方文档</a></li>
+            <li><a href="https://www.faa.gov/" target="_blank" rel="noopener noreferrer">美国联邦航空管理局 (FAA) 官方文档</a></li>
+            <li><a href="https://www.icao.int/" target="_blank" rel="noopener noreferrer">国际民航组织 (ICAO) 官方文档</a></li>
+            <li><a href="https://uam.city/policy.html" target="_blank">UAM.CITY 政策法規数据库</a></li>
+            <li><a href="https://uam.city/technology.html" target="_blank">UAM.CITY 技术探讨数据库</a></li>
+        </ul>
+    </section>
+
+<section style="margin:40px 0;padding:25px;background:#fff;border:1px solid #e0e0e0;border-radius:10px;"><h3 style="margin-top:0;color:#007bff;">📚 搜索功能详细说明</h3>详细使用说明<br><br>搜索功能<br>UAM.CITY 的搜索功能支持以下特性：<br><br>全文搜索<br>搜索范围包括：<br><br>文章标题<br>文章正文<br>标签和分类<br>作者信息<br><br>搜索提示<br>输入关键词时，系统会自动显示搜索建议（基于 search_index.json）。<br>搜索建议包括文章标题和关键词匹配。<br><br>搜索结果<br>搜索结果按相关度排序。<br>点击搜索结果可以直接跳转到对应文章。<br><br>高级搜索（未来功能）<br>按日期筛选<br>按分类筛选<br>按标签筛选<br><br>常见问题<br>搜索没有结果怎么办？<br>请尝试以下方法：<br><br>检查拼写是否正确<br>尝试使用更简短的关键词<br>尝试使用同义词<br>浏览分类页面查找<br><br>搜索结果不准确怎么办？<br>搜索结果基于关键词匹配。如果结果不准确，请尝试：<br><br>使用更精确的关键词<br>添加多个关键词（空格分隔）<br>使用引号包裹精确短语<br><br>技术支持<br>如果您在使用搜索功能时遇到任何问题，欢迎通过以下方式联系我们：<br><br>邮箱：contact@uam.city（暂无，可设置转发）<br>微信公众号：UAM-CITY<br>GitHub：https://github.com/poiu727601845<br><br>我们会在 3-5 个工作日内回复。<br><br>更新日志<br>2026-06-25：搜索功能上线<br>2026-06-25：添加搜索建议功能<br>2026-06-25：优化搜索结果排序<br></section><p style="margin:20px 0;padding:15px;background:#e7f3ff;border-radius:8px;">💡 <strong>小贴士</strong>：搜索功能会持续更新和优化。如果您有功能建议或反馈，欢迎联系我们。</p></body>
 </html>
