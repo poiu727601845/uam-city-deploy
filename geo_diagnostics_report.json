@@ -1,0 +1,356 @@
+{
+  "timestamp": "2026-06-25T12:52:01.262663",
+  "pages": [
+    {
+      "url": "https://uam.city/",
+      "path": "/",
+      "status": 200,
+      "checks": {
+        "heading_structure": {
+          "score": 10,
+          "count": 15,
+          "h1_count": 1
+        },
+        "faq_structured_data": {
+          "score": 0,
+          "needs_schema": true,
+          "recommendation": "添加FAQPage结构化数据"
+        },
+        "eeat_signals": {
+          "score": 12,
+          "max": 20,
+          "signals": [
+            "date",
+            "contact",
+            "external_links"
+          ]
+        },
+        "ai_readability": {
+          "score": 13,
+          "word_count": 832,
+          "structured_elements": 1
+        },
+        "schema_markup": {
+          "score": 13,
+          "count": 1,
+          "types": [
+            "WebSite"
+          ]
+        },
+        "internal_linking": {
+          "score": 10,
+          "internal_links": 5,
+          "breadcrumb": false
+        },
+        "image_alt": {
+          "score": 10,
+          "count": 0
+        },
+        "crawlability": {
+          "score": 10,
+          "response_time": 1.955393
+        }
+      }
+    },
+    {
+      "url": "https://uam.city/technology",
+      "path": "/technology",
+      "status": 200,
+      "checks": {
+        "heading_structure": {
+          "score": 10,
+          "count": 43,
+          "h1_count": 1
+        },
+        "faq_structured_data": {
+          "score": 0,
+          "needs_schema": true,
+          "recommendation": "添加FAQPage结构化数据"
+        },
+        "eeat_signals": {
+          "score": 12,
+          "max": 20,
+          "signals": [
+            "date",
+            "contact",
+            "external_links"
+          ]
+        },
+        "ai_readability": {
+          "score": 18,
+          "word_count": 2976,
+          "structured_elements": 12
+        },
+        "schema_markup": {
+          "score": 14,
+          "count": 1,
+          "types": [
+            "Article"
+          ]
+        },
+        "internal_linking": {
+          "score": 10,
+          "internal_links": 1,
+          "breadcrumb": false
+        },
+        "image_alt": {
+          "score": 10,
+          "count": 0
+        },
+        "crawlability": {
+          "score": 10,
+          "response_time": 1.432953
+        }
+      }
+    },
+    {
+      "url": "https://uam.city/enterprise",
+      "path": "/enterprise",
+      "status": 200,
+      "checks": {
+        "heading_structure": {
+          "score": 10,
+          "count": 50,
+          "h1_count": 1
+        },
+        "faq_structured_data": {
+          "score": 0,
+          "needs_schema": true,
+          "recommendation": "添加FAQPage结构化数据"
+        },
+        "eeat_signals": {
+          "score": 12,
+          "max": 20,
+          "signals": [
+            "date",
+            "contact",
+            "external_links"
+          ]
+        },
+        "ai_readability": {
+          "score": 18,
+          "word_count": 4086,
+          "structured_elements": 32
+        },
+        "schema_markup": {
+          "score": 14,
+          "count": 1,
+          "types": [
+            "Article"
+          ]
+        },
+        "internal_linking": {
+          "score": 10,
+          "internal_links": 1,
+          "breadcrumb": false
+        },
+        "image_alt": {
+          "score": 10,
+          "count": 0
+        },
+        "crawlability": {
+          "score": 10,
+          "response_time": 1.774621
+        }
+      }
+    },
+    {
+      "url": "https://uam.city/report",
+      "path": "/report",
+      "status": 200,
+      "checks": {
+        "heading_structure": {
+          "score": 10,
+          "count": 8,
+          "h1_count": 1
+        },
+        "faq_structured_data": {
+          "score": 0,
+          "needs_schema": true,
+          "recommendation": "添加FAQPage结构化数据"
+        },
+        "eeat_signals": {
+          "score": 12,
+          "max": 20,
+          "signals": [
+            "date",
+            "contact",
+            "external_links"
+          ]
+        },
+        "ai_readability": {
+          "score": 13,
+          "word_count": 349,
+          "structured_elements": 1
+        },
+        "schema_markup": {
+          "score": 14,
+          "count": 1,
+          "types": [
+            "Article"
+          ]
+        },
+        "internal_linking": {
+          "score": 10,
+          "internal_links": 1,
+          "breadcrumb": false
+        },
+        "image_alt": {
+          "score": 10,
+          "count": 0
+        },
+        "crawlability": {
+          "score": 10,
+          "response_time": 1.415037
+        }
+      }
+    },
+    {
+      "url": "https://uam.city/qa/",
+      "path": "/qa/",
+      "status": 200,
+      "checks": {
+        "heading_structure": {
+          "score": 10,
+          "count": 28,
+          "h1_count": 1
+        },
+        "faq_structured_data": {
+          "score": 8,
+          "count": 20,
+          "needs_schema": true
+        },
+        "eeat_signals": {
+          "score": 7,
+          "max": 20,
+          "signals": [
+            "contact",
+            "external_links"
+          ]
+        },
+        "ai_readability": {
+          "score": 15,
+          "word_count": 2322,
+          "structured_elements": 0
+        },
+        "schema_markup": {
+          "score": 0,
+          "count": 0,
+          "recommendation": "添加Schema Markup"
+        },
+        "internal_linking": {
+          "score": 10,
+          "internal_links": 2,
+          "breadcrumb": false
+        },
+        "image_alt": {
+          "score": 10,
+          "count": 0
+        },
+        "crawlability": {
+          "score": 10,
+          "response_time": 2.291024
+        }
+      }
+    },
+    {
+      "url": "https://uam.city/search",
+      "path": "/search",
+      "status": 200,
+      "checks": {
+        "heading_structure": {
+          "score": 10,
+          "count": 2,
+          "h1_count": 1
+        },
+        "faq_structured_data": {
+          "score": 0,
+          "needs_schema": true,
+          "recommendation": "添加FAQPage结构化数据"
+        },
+        "eeat_signals": {
+          "score": 5,
+          "max": 20,
+          "signals": [
+            "external_links"
+          ]
+        },
+        "ai_readability": {
+          "score": 8,
+          "word_count": 141,
+          "structured_elements": 1
+        },
+        "schema_markup": {
+          "score": 10,
+          "count": 1,
+          "types": [
+            "WebPage"
+          ]
+        },
+        "internal_linking": {
+          "score": 10,
+          "internal_links": 0,
+          "breadcrumb": false
+        },
+        "image_alt": {
+          "score": 10,
+          "count": 0
+        },
+        "crawlability": {
+          "score": 10,
+          "response_time": 1.628947
+        }
+      }
+    },
+    {
+      "url": "https://uam.city/calendar",
+      "path": "/calendar",
+      "status": 200,
+      "checks": {
+        "heading_structure": {
+          "score": 10,
+          "count": 4,
+          "h1_count": 1
+        },
+        "faq_structured_data": {
+          "score": 0,
+          "needs_schema": true,
+          "recommendation": "添加FAQPage结构化数据"
+        },
+        "eeat_signals": {
+          "score": 5,
+          "max": 20,
+          "signals": [
+            "external_links"
+          ]
+        },
+        "ai_readability": {
+          "score": 8,
+          "word_count": 150,
+          "structured_elements": 1
+        },
+        "schema_markup": {
+          "score": 10,
+          "count": 1,
+          "types": [
+            "CollectionPage"
+          ]
+        },
+        "internal_linking": {
+          "score": 10,
+          "internal_links": 0,
+          "breadcrumb": false
+        },
+        "image_alt": {
+          "score": 10,
+          "count": 0
+        },
+        "crawlability": {
+          "score": 7,
+          "response_time": 3.706399
+        }
+      }
+    }
+  ],
+  "total_score": 57
+}

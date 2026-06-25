@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>低空经济日历 - UAM.CITY 行业重要日期与事件</title>
+    <meta name="description" content="低空经济行业重要日期日历：政策节点、行业会议、融资事件、企业发布、财报预告等。跟踪低空经济发展关键时间节点。">
+    <meta name="keywords" content="低空经济日历，行业会议，政策节点，eVTOL，适航审定，融资事件">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://uam.city/calendar.html">
+    <meta property="og:title" content="低空经济日历 | 行业重要日期与事件 — UAM.CITY">
+    <meta property="og:description" content="跟踪低空经济发展关键时间节点">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://uam.city/calendar.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"CollectionPage","name":"低空经济日历 - UAM.CITY","description":"低空经济行业重要日期与事件日历","url":"https://uam.city/calendar.html","inLanguage":"zh-CN","isPartOf":{"@id":"https://uam.city/#website"}}
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; line-height: 1.6; color: #333; background: #f5f7fa; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        header { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: white; padding: 40px 0 30px; text-align: center; }
+        header h1 { font-size: 2em; margin-bottom: 10px; }
+        nav { background: #1a1a2e; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; }
+        nav a { display: block; padding: 15px 20px; color: #ccc; text-decoration: none; font-size: 14px; }
+        nav a:hover { color: #fff; background: rgba(255,255,255,0.1); }
+        nav a.active { color: #fff; background: rgba(255,255,255,0.1); }
+        .page-hero { background: linear-gradient(135deg, #f093fb, #f5576c); color: white; padding: 40px 20px; text-align: center; margin-bottom: 30px; }
+        .page-hero h2 { font-size: 2em; margin-bottom: 10px; }
+        .calendar-container { background: white; border-radius: 12px; padding: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.07); margin: 20px 0; }
+        .calendar-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+        .calendar-nav h3 { font-size: 1.5em; color: #1a1a2e; }
+        .calendar-nav button { background: #a18cd1; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+        .calendar-nav button:hover { background: #8872c0; }
+        .calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1px; background: #eee; border: 1px solid #eee; border-radius: 8px; overflow: hidden; }
+        .calendar-day-header { background: #f8f9fa; padding: 10px; text-align: center; font-weight: 500; color: #666; font-size: 14px; }
+        .calendar-day { background: white; padding: 10px; min-height: 80px; position: relative; }
+        .calendar-day:hover { background: #f8f9fa; }
+        .calendar-day .day-number { font-weight: 500; font-size: 14px; margin-bottom: 5px; }
+        .calendar-day.today .day-number { background: #f5576c; color: white; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+        .calendar-day.other-month { background: #f5f5f5; }
+        .calendar-event { font-size: 11px; padding: 2px 4px; border-radius: 3px; margin-bottom: 2px; cursor: pointer; }
+        .event-policy { background: #fff3e0; color: #e65100; }
+        .event-conference { background: #e3f2fd; color: #0d47a1; }
+        .event-financing { background: #e8f5e9; color: #1b5e20; }
+        .event-product { background: #fce4ec; color: #880e4f; }
+        .event-report { background: #f3e5f5; color: #4a148c; }
+        .event-list { margin-top: 30px; }
+        .event-list h3 { color: #1a1a2e; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #f5576c; }
+        .event-item { display: flex; padding: 15px 0; border-bottom: 1px solid #eee; }
+        .event-item:last-child { border-bottom: none; }
+        .event-date { min-width: 80px; text-align: center; margin-right: 20px; }
+        .event-date .month { font-size: 12px; color: #999; }
+        .event-date .day { font-size: 24px; font-weight: 500; color: #1a1a2e; }
+        .event-content { flex: 1; }
+        .event-title { font-weight: 500; color: #1a1a2e; margin-bottom: 5px; }
+        .event-desc { color: #666; font-size: 14px; }
+        .event-tag { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; margin-left: 10px; }
+        .tag-policy { background: #fff3e0; color: #e65100; }
+        .tag-conference { background: #e3f2fd; color: #0d47a1; }
+        .tag-financing { background: #e8f5e9; color: #1b5e20; }
+        .tag-product { background: #fce4ec; color: #880e4f; }
+        .tag-report { background: #f3e5f5; color: #4a148c; }
+        footer { background: #1a1a2e; color: #999; text-align: center; padding: 30px 0; margin-top: 40px; }
+        .update-info { text-align: center; color: #999; font-size: 12px; margin: 20px 0; }
+        @media (max-width: 768px) { 
+            nav a { padding: 10px 12px; font-size: 13px; }
+            .calendar-grid { font-size: 12px; }
+            .calendar-day { min-height: 60px; padding: 5px; }
+            .calendar-event { font-size: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <header><div class="container"><h1>UAM.CITY — 中国低空经济行业门户</h1><p>城市空中交通 · 低空经济 · 行业门户</p></div></header>
+<!-- 示例图片（带有描述性 Alt 属性） -->
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3QgZmlsbD0iIzJjNTM2NCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMTUwIiBmaWxsPSJ3aGl0ZSIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIj7mtLvliqjml6XljoY8L3RleHQ+CiAgPHRleHQgeD0iMjAwIiB5PSIxODAiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiPuS8muiuruWxleiniCDmtLvliqjlronmjpI8L3RleHQ+Cjwvc3ZnPg==" alt="行业活动日历：展示UAM行业会议、展览和活动安排" style="max-width:100%;height:auto;margin:20px 0;border-radius:12px;" />
+
+<!-- 示例图片（带有描述性 Alt 属性） -->
+<div style="text-align:center;margin:20px 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect fill="#2c5364" width="400" height="300" rx="12"/>
+  <text x="200" y="150" fill="white" font-size="24" text-anchor="middle" font-family="Arial">活动日历</text>
+  <text x="200" y="180" fill="white" font-size="16" text-anchor="middle" font-family="Arial">会议展览 活动安排</text>
+</svg>
+</div>
+
+    <nav><ul><li><a href="index.html">首页</a></li><li><a href="policy.html">政策法规</a></li><li><a href="technology.html">技术进展</a></li><li><a href="enterprise.html">企业动态</a></li><li><a href="investment.html">投资趋势</a></li><li><a href="report.html">行业报告</a></li><li><a href="qa/">问答</a></li><li><a href="tools.html">工具导航</a></li><li><a href="calendar.html" class="active">日历</a></li><li><a href="search.html">搜索</a></li></ul></nav>
+    <main class="container">
+        <section class="page-hero"><h2>📅 低空经济日历</h2><p>行业重要日期与事件跟踪</p></section>
+        
+        <div class="calendar-container">
+            <div class="calendar-nav">
+                <button onclick="changeMonth(-1)">← 上月</button>
+                <h3 id="currentMonth"></h3>
+                <button onclick="changeMonth(1)">下月 →</button>
+            </div>
+            <div class="calendar-grid" id="calendarGrid">
+                <div class="calendar-day-header">日</div>
+                <div class="calendar-day-header">一</div>
+                <div class="calendar-day-header">二</div>
+                <div class="calendar-day-header">三</div>
+                <div class="calendar-day-header">四</div>
+                <div class="calendar-day-header">五</div>
+                <div class="calendar-day-header">六</div>
+            </div>
+        </div>
+
+        <div class="event-list">
+            <h3>📋 近期重要事件</h3>
+            <div id="eventList"></div>
+        </div>
+    </main>
+    <footer><div class="container"><p>&copy; 2026 uam.city — 城市空中交通门户 · 保留所有权利</p></div></footer>
+    <script>
+        let currentDate = new Date();
+        
+        const events = [
+            { date: '2026-07-01', title: '低空经济试点地区扩容评估', type: 'policy', desc: '国家发改委评估首批试点地区成效' },
+            { date: '2026-07-15', title: '珠海航展 2026', type: 'conference', desc: '第十五届中国国际航空航天博览会' },
+            { date: '2026-08-20', title: '亿航智能 Q2 财报发布', type: 'report', desc: 'NASDAQ: EH' },
+            { date: '2026-09-10', title: 'eVTOL 适航审定新规出台', type: 'policy', desc: '民航局发布新版适航审定程序' },
+            { date: '2026-10-01', title: '中华人民共和国成立 75 周年', type: 'policy', desc: '国庆阅兵可能展示 eVTOL 装备' },
+            { date: '2026-11-15', title: '低空经济创新发展大会', type: 'conference', desc: '深圳举办' },
+            { date: '2026-12-20', title: '2027 年低空经济预算草案', type: 'policy', desc: '财政部公布低空经济专项预算' }
+        ];
+        
+        function renderCalendar() {
+            const year = currentDate.getFullYear();
+            const month = currentDate.getMonth();
+            const today = new Date();
+            
+            document.getElementById('currentMonth').textContent = `${year}年${month + 1}月`;
+            
+            const firstDay = new Date(year, month, 1).getDay();
+            const daysInMonth = new Date(year, month + 1, 0).getDate();
+            const daysInPrevMonth = new Date(year, month, 0).getDate();
+            
+            let html = '';
+            
+            // 上个月日期
+            for (let i = firstDay - 1; i >= 0; i--) {
+                html += `<div class="calendar-day other-month"><div class="day-number">${daysInPrevMonth - i}</div></div>`;
+            }
+            
+            // 本月日期
+            for (let day = 1; day <= daysInMonth; day++) {
+                const dateStr = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+                const isToday = today.getFullYear() === year && today.getMonth() === month && today.getDate() === day;
+                const dayEvents = events.filter(e => e.date === dateStr);
+                
+                let eventHtml = '';
+                dayEvents.forEach(event => {
+                    eventHtml += `<div class="calendar-event event-${event.type}" title="${event.title}">${event.title.substring(0, 8)}${event.title.length > 8 ? '...' : ''}</div>`;
+                });
+                
+                html += `<div class="calendar-day${isToday ? ' today' : ''}"><div class="day-number">${day}</div>${eventHtml}</div>`;
+            }
+            
+            // 下个月日期
+            const remainingCells = 42 - (firstDay + daysInMonth);
+            for (let day = 1; day <= remainingCells; day++) {
+                html += `<div class="calendar-day other-month"><div class="day-number">${day}</div></div>`;
+            }
+            
+            const grid = document.getElementById('calendarGrid');
+            grid.innerHTML = grid.innerHTML.split('\n').slice(0, 7).join('\n') + '\n' + html;
+        }
+        
+        function changeMonth(delta) {
+            currentDate.setMonth(currentDate.getMonth() + delta);
+            renderCalendar();
+        }
+        
+        function renderEventList() {
+            const upcoming = events.filter(e => new Date(e.date) >= new Date()).sort((a, b) => new Date(a.date) - new Date(b.date)).slice(0, 5);
+            
+            let html = '';
+            upcoming.forEach(event => {
+                const date = new Date(event.date);
+                const tagClass = `tag-${event.type}`;
+                const typeName = { policy: '政策', conference: '会议', financing: '融资', product: '产品', report: '财报' }[event.type];
+                
+                html += `
+                    <div class="event-item">
+                        <div class="event-date">
+                            <div class="month">${date.getMonth() + 1}月</div>
+                            <div class="day">${date.getDate()}</div>
+                        </div>
+                        <div class="event-content">
+                            <div class="event-title">${event.title}<span class="event-tag ${tagClass}">${typeName}</span></div>
+                            <div class="event-desc">${event.desc}</div>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            document.getElementById('eventList').innerHTML = html;
+        }
+        
+        renderCalendar();
+        renderEventList();
+    </script>
+</body>
+</html>

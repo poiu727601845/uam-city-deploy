@@ -1,7 +1,9 @@
 # UAM.CITY - Robots.txt
+# 允许所有搜索引擎和 AI 爬虫访问
 
 User-agent: *
 Allow: /
+Allow: /index.html
 Allow: /policy.html
 Allow: /technology.html
 Allow: /enterprise.html
@@ -10,5 +12,25 @@ Allow: /report.html
 Allow: /tools.html
 Allow: /search.html
 Allow: /qa/
+Allow: /articles/
+Allow: /llms.txt
+Allow: /sitemap.xml
+Allow: /seo-dashboard.html
 
 Sitemap: https://uam.city/sitemap.xml
+
+# 允许的 AI/LLM 爬虫
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Disallow: /
+
+User-agent: CCBot
+Allow: /
+Allow: /llms.txt
+Disallow: /
+
+User-agent: AnthropicBot
+Allow: /
+Allow: /llms.txt
+Disallow: /
