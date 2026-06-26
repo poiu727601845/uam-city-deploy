@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-06-25T14:27:27.018842",
+  "timestamp": "2026-06-25T14:35:56.314744",
   "pages": [
     {
       "url": "https://uam.city/",
@@ -36,11 +36,11 @@
           "score": 25,
           "count": 5,
           "types": [
-            "Organization",
             "Article",
-            "FAQPage",
             "WebSite",
-            "BreadcrumbList"
+            "Organization",
+            "BreadcrumbList",
+            "FAQPage"
           ]
         },
         "internal_linking": {
@@ -56,7 +56,7 @@
         },
         "crawlability": {
           "score": 10,
-          "response_time": 1.010146
+          "response_time": 0.961867
         }
       }
     },
@@ -95,12 +95,12 @@
           "score": 25,
           "count": 6,
           "types": [
-            "Organization",
-            "WebSite",
             "Article",
-            "FAQPage",
+            "WebSite",
+            "Organization",
+            "BreadcrumbList",
             "ItemList",
-            "BreadcrumbList"
+            "FAQPage"
           ]
         },
         "internal_linking": {
@@ -116,7 +116,7 @@
         },
         "crawlability": {
           "score": 10,
-          "response_time": 0.753635
+          "response_time": 0.794952
         }
       }
     },
@@ -155,12 +155,12 @@
           "score": 25,
           "count": 6,
           "types": [
-            "Organization",
-            "WebSite",
             "Article",
-            "FAQPage",
+            "WebSite",
+            "Organization",
+            "BreadcrumbList",
             "ItemList",
-            "BreadcrumbList"
+            "FAQPage"
           ]
         },
         "internal_linking": {
@@ -176,7 +176,7 @@
         },
         "crawlability": {
           "score": 10,
-          "response_time": 0.787243
+          "response_time": 0.75098
         }
       }
     },
@@ -215,12 +215,12 @@
           "score": 25,
           "count": 6,
           "types": [
-            "Organization",
-            "WebSite",
             "Article",
-            "FAQPage",
+            "WebSite",
+            "Organization",
+            "BreadcrumbList",
             "ItemList",
-            "BreadcrumbList"
+            "FAQPage"
           ]
         },
         "internal_linking": {
@@ -236,7 +236,7 @@
         },
         "crawlability": {
           "score": 10,
-          "response_time": 0.760295
+          "response_time": 0.728093
         }
       }
     },
@@ -275,12 +275,12 @@
           "score": 25,
           "count": 6,
           "types": [
-            "Organization",
-            "WebSite",
             "Article",
-            "FAQPage",
+            "WebSite",
+            "Organization",
+            "BreadcrumbList",
             "ItemList",
-            "BreadcrumbList"
+            "FAQPage"
           ]
         },
         "internal_linking": {
@@ -296,7 +296,7 @@
         },
         "crawlability": {
           "score": 10,
-          "response_time": 0.905051
+          "response_time": 2.740442
         }
       }
     },
@@ -325,18 +325,18 @@
         },
         "ai_readability": {
           "score": 18,
-          "word_count": 1940,
+          "word_count": 1938,
           "structured_elements": 1
         },
         "schema_markup": {
           "score": 25,
           "count": 5,
           "types": [
-            "Organization",
             "Article",
-            "FAQPage",
             "WebSite",
-            "BreadcrumbList"
+            "Organization",
+            "BreadcrumbList",
+            "FAQPage"
           ]
         },
         "internal_linking": {
@@ -352,7 +352,7 @@
         },
         "crawlability": {
           "score": 10,
-          "response_time": 0.655018
+          "response_time": 0.893082
         }
       }
     },
@@ -391,11 +391,11 @@
           "score": 25,
           "count": 5,
           "types": [
-            "Organization",
             "Article",
-            "FAQPage",
             "WebSite",
-            "BreadcrumbList"
+            "Organization",
+            "BreadcrumbList",
+            "FAQPage"
           ]
         },
         "internal_linking": {
@@ -411,7 +411,7 @@
         },
         "crawlability": {
           "score": 10,
-          "response_time": 1.935813
+          "response_time": 0.626981
         }
       }
     },
@@ -450,11 +450,11 @@
           "score": 25,
           "count": 5,
           "types": [
-            "Organization",
             "Article",
-            "FAQPage",
             "WebSite",
-            "BreadcrumbList"
+            "Organization",
+            "BreadcrumbList",
+            "FAQPage"
           ]
         },
         "internal_linking": {
@@ -470,7 +470,7 @@
         },
         "crawlability": {
           "score": 10,
-          "response_time": 0.752273
+          "response_time": 0.864649
         }
       }
     }
