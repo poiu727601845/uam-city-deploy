@@ -157,6 +157,9 @@ class GEODiagnostics:
         
         # 检查是否有发布日期/更新日期
         date = soup.find(class_=re.compile(r'date|time|published', re.I))
+        if not date:
+            # 也检查 <time> 标签
+            date = soup.find('time')
         if date:
             print("  ✅ 找到发布日期")
             score += 5
