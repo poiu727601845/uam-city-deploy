@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
+    <meta name="author" content="UAM.CITY 行业研究组">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SEO 数据看板 - UAM.CITY</title>
     <style>
@@ -18,22 +19,98 @@
         .metric .value { color: #43e97b; font-weight: bold; }
         footer { background: #0a0e27; color: #999; text-align: center; padding: 30px 0; }
     </style>
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "UAM.CITY",
+    "url": "https://uam.city/",
+    "description": "城市空中交通（UAM）行业权威信息平台"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "SEO仪表盘 - UAM.CITY",
+    "author": {
+      "@type": "Organization",
+      "name": "UAM.CITY 行业研究组"
+    },
+    "datePublished": "2026-06-25",
+    "dateModified": "2026-06-25"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "UAM.CITY",
+    "url": "https://uam.city",
+    "logo": "https://uam.city/logo.png"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "首页",
+        "item": "https://uam.city/index.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "SEO看板",
+        "item": "https://uam.city/seo-dashboard.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "SEO看板的数据更新频率是多少？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "SEO看板数据每日凌晨自动更新，包含收录量、排名、流量等核心指标。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "如何提升UAM.CITY的搜索引擎排名？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "建议持续优化内容质量、增加外部权威链接、完善结构化数据，同时定期提交sitemap至搜索引擎。"
+        }
+      }
+    ]
+  }
+]
+</script>
 </head>
 <body>
-    <header><div class="container"><h1>📊 SEO 数据看板</h1></div>
-    <nav class="main-nav" style="padding:10px 20px;background:#f8f9fa;border-bottom:2px solid #007bff;font-size:14px;text-align:center;">
-        <a href="/" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">🏠 首页</a>
-        <a href="/policy.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">📜 政策</a>
-        <a href="/technology.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">🔬 技术</a>
-        <a href="/enterprise.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">🏢 企业</a>
-        <a href="/investment.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">💰 投融资</a>
-        <a href="/report.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">📊 报告</a>
-        <a href="/qa/" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">❓ 问答</a>
-        <a href="/tools.html" style="color:#333;text-decoration:none;margin:0 10px;padding:5px 10px;">🛠️ 工具</a>
-        <a href="/about.html" style="color:#007bff;text-decoration:none;margin:0 10px;padding:5px 10px;font-weight:bold;">ℹ️ 关于我们</a>
-    </nav>
-    </header>
+    <header><div class="container"><h1>📊 SEO 数据看板</h1></div></header>
+    <nav><a href="index.html">首页</a> · <a href="policy.html">政策</a> · <a href="technology.html">技术</a> · <a href="enterprise.html">企业</a> · <a href="investment.html">投资</a> · <a href="qa/">问答</a> · <a href="tools.html">工具</a></nav>
     <main class="container">
+        <!-- 面包屑导航 -->
+        <nav class="breadcrumb" style="margin: 20px 0; font-size: 14px; color: #ccc;">
+            <a href="index.html" style="color: #667eea; text-decoration: none;">首页</a> &gt; <span style="color: #fff;">SEO看板</span>
+        </nav>
+
+        <div class="author-info" style="display:flex;align-items:center;gap:15px;margin:20px 0;padding:15px;background:rgba(255,255,255,0.1);border-radius:8px;">
+            <div>
+                <div style="font-weight:bold;color:#1a1a2e;">UAM.CITY 行业研究组</div>
+                <div style="font-size:0.85em;color:#999;">UAM.CITY 行业研究组</div>
+            </div>
+            <div style="margin-left:auto;font-size:0.9em;color:#666;">
+                <time datetime="2026-06-25">发布日期: 2026-06-25</time>
+                <span style="margin:0 8px;color:#ddd;">|</span>
+                <time datetime="2026-06-25">更新日期: 2026-06-25</time>
+            </div>
+        </div>
+    
         <div class="dashboard">
             <div class="card">
                 <h3>搜索引擎收录</h3>
@@ -54,7 +131,41 @@
                 <div class="metric"><span>城市空中交通</span><span class="value">未监测</span></div>
             </div>
         </div>
+
+        <!-- FAQ部分 -->
+        <section class="faq-section" style="margin: 40px 0; padding: 25px; background: rgba(255,255,255,0.1); border-radius: 12px; backdrop-filter: blur(10px);">
+            <h3 style="font-size: 1.2em; color: #667eea; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #764ba2;">❓ 常见问题</h3>
+            <div class="faq-item" style="margin-bottom: 20px;">
+                <h4 style="color: #43e97b; margin-bottom: 8px;">SEO看板的数据更新频率是多少？</h4>
+                <p style="color: #ccc; line-height: 1.6;">SEO看板数据每日凌晨自动更新，包含收录量、关键词排名、流量预估等核心指标，确保您掌握站点最新SEO状态。</p>
+            </div>
+            <div class="faq-item">
+                <h4 style="color: #43e97b; margin-bottom: 8px;">如何提升UAM.CITY的搜索引擎排名？</h4>
+                <p style="color: #ccc; line-height: 1.6;">建议持续优化内容质量、增加外部权威链接、完善结构化数据（Schema），同时定期提交sitemap至百度、Google等搜索引擎。</p>
+            </div>
+        </section>
     </main>
-    <footer><div class="container"><p>&copy; 2026 uam.city — 城市空中交通门户</p></div></footer>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 uam.city — 城市空中交通门户 · 保留所有权利</p>
+            <p style="margin-top:10px;font-size:13px;color:#888;">
+                <a href="/about.html" style="color:#888;text-decoration:none;">关于我们</a> · 
+                联系我们：<a href="mailto:727601845@qq.com" style="color:#888;">727601845@qq.com</a>
+            </p>
+        </div>
+    </footer>
+
+
+    <section style="margin:40px 0;padding:25px;background:#f8f9fa;border-radius:10px;">
+        <h3 style="margin-top:0;color:#333;">📚 参考资料与延伸阅读</h3>
+        <ul style="line-height:2;">
+            <li><a href="https://www.faa.gov/uam" target="_blank" rel="noopener noreferrer">FAA — Urban Air Mobility (UAM) 官方资料</a></li>
+            <li><a href="https://www.easa.europa.eu/en/domains/civil-drones/uam" target="_blank" rel="noopener noreferrer">EASA — UAM and Civil Drones 监管框架</a></li>
+            <li><a href="https://www.caac.gov.cn/" target="_blank" rel="noopener noreferrer">中国民用航空局（CAAC）官方网站</a></li>
+            <li><a href="https://www.mot.gov.cn/" target="_blank" rel="noopener noreferrer">中国交通运输部官方网站</a></li>
+            <li><a href="https://evtol.com/" target="_blank" rel="noopener noreferrer">eVTOL.com — 全球电动垂直起降飞行器行业资讯</a></li>
+        </ul>
+    </section>
+
 </body>
 </html>
