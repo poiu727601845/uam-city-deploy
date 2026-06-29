@@ -26,3 +26,6 @@ venv/
 # 临时文件
 *.bak
 *.backup
+
+.vercel
+# 2026-06-29 GEO 优化总结
